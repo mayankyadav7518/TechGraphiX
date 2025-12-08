@@ -170,11 +170,17 @@ export default function Home() {
             help brands dominate online.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <button onClick={() => navigate("/contact")} className="px-10 py-5 bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold rounded-full shadow-2xl hover:shadow-amber-500/50 transform hover:scale-105 transition-all duration-300 flex items-center gap-3 group">
+            <button
+              onClick={() => navigate("/contact")}
+              className="px-10 py-5 bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold rounded-full shadow-2xl hover:shadow-amber-500/50 transform hover:scale-105 transition-all duration-300 flex items-center gap-3 group"
+            >
               Start Your Project{" "}
               <FaArrowRight className="group-hover:translate-x-2 transition" />
             </button>
-            <button onClick={() => navigate("/portfolio")} className="px-10 py-5 border-2 border-white/50 backdrop-blur-md hover:bg-white/10 rounded-full font-semibold transition">
+            <button
+              onClick={() => navigate("/portfolio")}
+              className="px-10 py-5 border-2 border-white/50 backdrop-blur-md hover:bg-white/10 rounded-full font-semibold transition"
+            >
               View Our Work
             </button>
           </div>
@@ -370,7 +376,10 @@ export default function Home() {
           <p className="text-xl text-gray-300 mb-10">
             Let's discuss your project and create something amazing together.
           </p>
-          <button onClick={() => navigate("/contact")} className="px-12 py-6 bg-amber-500 hover:bg-amber-600 text-slate-900 text-xl font-bold rounded-full shadow-2xl hover:shadow-amber-500/50 transform hover:scale-105 transition-all duration-300">
+          <button
+            onClick={() => navigate("/contact")}
+            className="px-12 py-6 bg-amber-500 hover:bg-amber-600 text-slate-900 text-xl font-bold rounded-full shadow-2xl hover:shadow-amber-500/50 transform hover:scale-105 transition-all duration-300"
+          >
             Get Started Today
           </button>
         </div>
@@ -412,7 +421,7 @@ export default function Home() {
       </section>
 
       {/* Contact Form */}
-      <section className="py-24 px-6 bg-linear-to-b from-slate-50 to-white">
+      {/* <section className="py-24 px-6 bg-linear-to-b from-slate-50 to-white">
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-extrabold text-slate-800 mb-6">
             Let's Build Something Great
@@ -444,6 +453,32 @@ export default function Home() {
               Send Message
             </button>
           </form>
+        </div>
+      </section> */}
+
+      <section className="py-24 text-center text-white">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-slate-800 text-4xl md:text-5xl font-extrabold mb-6">
+            Ready to Write Your Success Story?
+          </h2>
+          <p className="text-xl text-slate-700 mb-10 max-w-2xl mx-auto">
+            Join 900+ businesses that grew with TechGraphiX. Let's build
+            something extraordinary together.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
+            <button
+              onClick={() => navigate("/contact")}
+              className="px-8 py-4 bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold text-xl rounded-full shadow-2xl hover:shadow-amber-500/50 transform hover:scale-105 transition-all duration-300"
+            >
+              Start Your Project
+            </button>
+            <button
+              onClick={() => navigate("/portfolio")}
+              className="text-black px-8 py-4 border-2 border-gray-500 backdrop-blur-md hover:bg-gray-700 hover:text-white rounded-full font-bold text-xl transition-all duration-300"
+            >
+              View Our Work
+            </button>
+          </div>
         </div>
       </section>
     </>

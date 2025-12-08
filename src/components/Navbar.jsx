@@ -6,7 +6,7 @@ import logo from "../assets/logo.png";
 
 export default function Navbar() {
   const navigate = useNavigate();
-  
+
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
@@ -25,6 +25,7 @@ export default function Navbar() {
     { name: "About", path: "/about" },
     { name: "Services", path: "/services" },
     { name: "Portfolio", path: "/portfolio" },
+    { name: "Career", path: "/career" },
     { name: "Contact", path: "/contact" },
   ];
 

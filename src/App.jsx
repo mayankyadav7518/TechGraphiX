@@ -7,6 +7,7 @@ import Home from "./components/Home";
 import About from "./components/About";
 import Services from "./components/Services";
 import Portfolio from "./components/Portfolio";
+import Career from "./components/Career";
 import Contact from "./components/Contact";
 
 // ScrollToTop Component
@@ -31,6 +32,7 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
         <Route path="/portfolio" element={<Portfolio />} />
+        <Route path="/career" element={<Career />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
 

@@ -1,11 +1,6 @@
-
-
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import {
-  FaWhatsapp,
-  FaYoutube,
-} from "react-icons/fa6";
+import { FaWhatsapp, FaYoutube } from "react-icons/fa6";
 import ScrollProgress from "./ScrollProgress";
 import {
   FaEnvelope,
@@ -99,11 +94,11 @@ const ContactUs = () => {
                 we'll respond within 24 hours.
               </p>
 
-              <div className="space-y-8">
+              <div className="space-y-8 md:space-y-10">
                 {/* Phone */}
                 <a
                   href="tel:+918187976063"
-                  className="flex items-center gap-5 group"
+                  className="flex items-center gap-5 group max-md:flex-col max-md:text-center"
                 >
                   <div className="w-14 h-14 bg-amber-500/20 rounded-2xl flex items-center justify-center group-hover:bg-amber-500 transition">
                     <FaPhoneAlt className="text-2xl text-amber-400" />
@@ -119,12 +114,12 @@ const ContactUs = () => {
                 {/* Email */}
                 <a
                   href="mailto:info.techgraphix3@gmail.com"
-                  className="flex items-center gap-5 group"
+                  className="flex items-center gap-5 group max-md:flex-col max-md:text-center"
                 >
                   <div className="w-14 h-14 bg-amber-500/20 rounded-2xl flex items-center justify-center group-hover:bg-amber-500 transition">
                     <FaEnvelope className="text-2xl text-amber-400" />
                   </div>
-                  <div>
+                  <div className="break-all">
                     <p className="text-sm text-gray-400">Email Us</p>
                     <p className="text-xl font-bold group-hover:text-amber-400 transition">
                       info.techgraphix3@gmail.com
@@ -137,16 +132,15 @@ const ContactUs = () => {
                   href="https://maps.google.com/?q=Gorakhpur,Uttar+Pradesh,India"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-5 group"
+                  className="flex items-center gap-5 group max-md:flex-col max-md:text-center"
                 >
                   <div className="w-14 h-14 bg-amber-500/20 rounded-2xl flex items-center justify-center group-hover:bg-amber-500 transition">
                     <FaMapMarkerAlt className="text-2xl text-amber-400" />
                   </div>
                   <div>
                     <p className="text-sm text-gray-400">Visit Us</p>
-                    <p className="text-xl font-bold group-hover:text-amber-400 transition">
-                      Gorakhpur, Uttar Pradesh
-                      <br />
+                    <p className="text-xl font-bold group-hover:text-amber-400 transition leading-snug">
+                      Gorakhpur, Uttar Pradesh <br />
                       India 273209
                     </p>
                   </div>
@@ -276,7 +270,7 @@ const ContactUs = () => {
           </h2>
           <div className="rounded-3xl overflow-hidden shadow-2xl border-8 border-white">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3562.0635635700256!2d83.37087017499818!3d26.76213497677967!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399144c39aa24411%3A0x80466b579ee90b3a!2sGorakhpur%2C%20Uttar%20Pradesh%20273209!5e0!3m2!1sen!2sin!4v1717693232893"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113996.62469450945!2d83.32150990205777!3d26.763691325586898!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3991446a0c332489%3A0x1ff3f97fdcc6bfa2!2sGorakhpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1765035442446!5m2!1sen!2sin"
               width="100%"
               height="500"
               style={{ border: 0 }}
@@ -284,7 +278,7 @@ const ContactUs = () => {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               title="TechGraphiX Location"
-            ></iframe>
+            />
           </div>
         </div>
       </section>
